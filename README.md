@@ -1,16 +1,20 @@
-## Hi there 👋
+## Joshua Kolawole
+Data Analyst | M.A. Information Systems, Pace University | New York City
 
-<!--
-**abayomi-joshua-creator/abayomi-joshua-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with SQL, Python, and BI tools to turn raw data into decisions — from relational database design to dashboard reporting. My background spans data analysis internships in both fintech and nonprofit operations, and I'm currently expanding into data engineering fundamentals.
 
-Here are some ideas to get you started:
+### Core Skills
+SQL (joins, subqueries, aggregation, window functions) • Python (pandas) • PostgreSQL • MySQL • Power BI • Tableau • Excel • Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Building
+- **NYC 311 Service Requests Analysis** — SQL-driven analysis of resolution times and service delays across NYC boroughs
+- **BordaPay & Bordalogistics delivery  Database Design** — Relational schema and ER modeling for a digital payments platform
+  
+- **Retail Sales Dashboard** — Python/pandas + Power BI end-to-end analysis
+
+### Experience
+Data Analyst Intern @ Global Family Network · Junior Data Analyst @ Neptune Microfinance Bank
+
+👯 Open to collaborating on data analytics/engineering projects — reach out if you're working on something interesting
+
+📫 kolajosh2000@gmail.com· linkedin.com/in/joshua2000

@@ -8,7 +8,7 @@ SQL (joins, subqueries, aggregation, window functions) • Python (pandas) • P
 
 ### Currently Building
 - **NYC 311 Service Requests Analysis** — SQL-driven analysis of resolution times and service delays across NYC boroughs
-- **BordaPay & Bordalogistics delivery  Database Design** — Relational schema and ER modeling for a digital payments platform
+- **BordaPay & Bordalogistics delivery  Database Design** — Relational schema and ER modeling for a digital payments platform & delivery platform 
   
 - **Retail Sales Dashboard** — Python/pandas + Power BI end-to-end analysis
 
@@ -17,4 +17,4 @@ Data Analyst Intern @ Global Family Network · Junior Data Analyst @ Neptune Mic
 
 👯 Open to collaborating on data analytics/engineering projects — reach out if you're working on something interesting
 
-📫 kolajosh2000@gmail.com· linkedin.com/in/joshua2000
+ linkedin.com/in/joshua2000

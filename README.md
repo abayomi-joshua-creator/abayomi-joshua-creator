@@ -11,7 +11,7 @@ models, with findings a manager can act on and methods I can defend.
 - 💼 Previously: Junior Data Analyst / Technical Analyst, Neptune
   Microfinance Bank (2022) · Data Analyst Intern, Global Family Network
   (2023)
-- 🛠️ SQL (PostgreSQL/MySQL/SQLite) · Python (pandas, NumPy,
+- 🛠️ SQL (PostgreSQL/MySQL/SQLite/DuckDB) · Python (pandas, NumPy,
   scikit-learn, matplotlib) · R/RStudio · Excel (PivotTables, XLOOKUP) ·
   Power BI (dashboards, DAX, star schemas)
 - 🔗 LinkedIn: [linkedin.com/in/joshua2000](https://www.linkedin.com/in/joshua2000)
@@ -30,6 +30,19 @@ with prioritised recommendations. Headline findings: dispatch delay
 drives lateness (4.7% vs 28.3%), high-value one-time buyers drive 53.4%
 of revenue, and the second-order window is 30 days.
 *Python · SQL · SQLite · scikit-learn*
+
+### ⭐ [NYC Congestion Pricing: Taxi & Rideshare Impact](https://github.com/abayomi-joshua-creator/nyc-congestion-pricing-taxi-rideshare)
+DuckDB pipeline over **376M real NYC TLC taxi and Uber/Lyft trip
+records** (32 monthly Parquet files, ~8.7 GB, aggregated out-of-core).
+Same-month before/after comparison plus difference-in-differences
+(CBD vs rest of city) for the January 2025 congestion toll, with a
+38-zone CBD definition derived from the official TLC shapefile and
+validated against the fee field. Headline findings: total CBD trips
+flat (+0.5%) masking a provider reshuffle — Uber CBD trips −8.8%
+(DiD −12.1%) as its average CBD fare rose $5.41 against a $1.50 toll,
+yellow cab CBD trips +15.7%, and CBD speeds improved for all three
+services. Zone choropleth map and HTML dashboard included.
+*Python · DuckDB · SQL · Parquet*
 
 ### [Mobile Game Ad Monetisation A/B Test](https://github.com/abayomi-joshua-creator/mobile-game-ad-monetisation-ab-test)
 Rewarded-ad placement experiment analysis: total revenue per user as the
